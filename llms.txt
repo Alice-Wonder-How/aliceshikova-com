@@ -1,32 +1,32 @@
-# Shikova
+# Alice Shikova
 
-> Premium marketing agency that builds revenue-generating marketing ecosystems for growth-stage and established brands.
+> GTM and capital advisor for Web3, fintech and AI founders. Helps companies build one story that wins investors (capital), customers (market) and partners (network).
 
 ## About
 
-Shikova is a senior-team marketing agency focused on converting marketing investment into measurable revenue. The team is fully in-house with no junior account managers and no outsourced work. Engagements are structured around outcomes, not hourly retainers.
+Alice Shikova is CMO at THE PLAN, where she leads the fundraise, and founder of Shikova GTM Advisory. She was previously CMO at Folks Finance and Head of Marketing at Arrays.org and SPACE ID. She is a certified product leader through Product School, writes for CoinMarketCap and has spoken at the United Nations Blockchain Academy, a16z Tech Week, Web Summit Lisbon, Devconnect Buenos Aires, ETH Milan, ETH Warsaw and Futurist Miami.
 
-## Services
+## What she does
 
-- **Brand Strategy** — Positioning, messaging hierarchy, and competitive differentiation
-- **Performance Marketing** — Paid media management across Meta, Google, and LinkedIn
-- **Creative Direction** — Visual identity, campaign creative, and content production
-- **SEO & Content** — Organic authority-building and long-form content
-- **Conversion Optimisation** — Landing pages, funnels, and A/B testing
-- **Growth Analytics** — Custom dashboards and attribution modelling
+- **Capital (investors):** raise narrative, pitch deck and data-room story, investor FAQ, target list, outreach campaigns, investor events and roundtables, investor updates
+- **Market (customers):** positioning, ICP, category language, launch plans, conversion paths, go-to-market
+- **Network (partners):** exchanges, ecosystems, KOLs and co-marketing
 
-## Process
+## Engagements
 
-1. **Discover** — Map competitive landscape, audience psychology, and growth gaps
-2. **Strategise** — Build a bespoke playbook covering positioning, channels, messaging, and conversion architecture
-3. **Execute** — Senior team delivers campaigns, creative, and content with no junior handoffs
-4. **Scale** — Ongoing optimisation based on performance data, month after month
+1. **Raise Readiness Sprint:** 4–6 weeks, fixed fee, before the round opens
+2. **Round Campaign:** monthly while the round is open
+3. **Fractional CMO + IR:** monthly, after the raise
 
-## Who it's for
+## Notes
 
-Growth-stage companies and established brands in B2B technology, professional services, consumer lifestyle, and e-commerce. Best suited for businesses with ambitious growth targets and the commercial acumen to invest in marketing seriously. Clients are based across North America, Europe, and the Middle East.
+- Works on fixed fees and retainers, not a percentage of money raised
+- Investor introductions are made through licensed partners where required
+- Token raises are handled alongside the client's legal counsel
+- Stages: pre-seed to Series A, and token projects from private round to launch
 
-## Results timeline
+## Contact
 
-- Performance marketing signals typically emerge within 30–60 days of a campaign going live
-- Brand and SEO results compound over 3–6 months
+- Book a call: https://calendly.com/alenashikova/30min
+- LinkedIn: https://www.linkedin.com/in/alice-shikova-36a708194/
+- X: https://x.com/AliceSh15
