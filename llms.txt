@@ -1,29 +1,30 @@
 # Alice Shikova
 
-> GTM and capital advisor for Web3, fintech and AI founders. Helps companies build one story that wins investors (capital), customers (market) and partners (network).
+> Go-to-market advisor for Web3, fintech and AI founders. Helps companies build one story that wins customers (market), partners (network) and investors (capital).
 
 ## About
 
-Alice Shikova is CMO at THE PLAN, where she participates in fundraising, and founder of Shikova GTM Advisory. She was previously CMO at Folks Finance and Head of Marketing at Arrays.org and SPACE ID. She is a certified product leader through Product School, writes for CoinMarketCap and has spoken at the United Nations Blockchain Academy, a16z Tech Week, Web Summit Lisbon, Devconnect Buenos Aires, ETH Milan, ETH Warsaw and Futurist Miami.
+Alice Shikova is CMO at THE PLAN, where she participates in fundraising, and founder of Shikova GTM Advisory, a marketing and communications consultancy. She was previously CMO at Folks Finance and Head of Marketing at Arrays.org and SPACE ID. She is a certified product leader through Product School, writes for CoinMarketCap and has spoken at the United Nations Blockchain Academy, a16z Tech Week, Web Summit Lisbon, Devconnect Buenos Aires, ETH Milan, ETH Warsaw and Futurist Miami.
 
 ## What she does
 
-- **Capital (investors):** raise narrative, pitch deck and data-room story, investor FAQ, target list, outreach campaigns, investor events and roundtables, investor updates
-- **Market (customers):** positioning, ICP, category language, launch plans, conversion paths, go-to-market
+- **Market (customers):** positioning, ICP, category language, messaging, launch plans, conversion paths, go-to-market
 - **Network (partners):** exchanges, ecosystems, KOLs and co-marketing
+- **Capital (investors):** investor narrative, pitch deck and data-room story, investor FAQ, investor updates; occasional warm introductions where there is a genuine fit
 
 ## Engagements
 
-1. **Raise Readiness Sprint:** 4–6 weeks, fixed fee, before the round opens
-2. **Round Campaign:** monthly while the round is open
-3. **Fractional CMO + IR:** monthly, after the raise
+1. **Go-to-Market Sprint:** 6–8 weeks, fixed fee
+2. **Investor Readiness Sprint:** 4–6 weeks, fixed fee, before the round opens
+3. **Marketing Advisory:** monthly retainer, senior marketing consultant alongside the team
 
 ## Notes
 
-- Works on fixed fees and retainers, not a percentage of money raised
-- Investor introductions are made through licensed partners where required
-- Token raises are handled alongside the client's legal counsel
+- Marketing and communications consulting only; not a broker-dealer or investment adviser
+- Does not solicit investors, negotiate terms or take fees based on capital raised
+- Works with token projects on positioning, materials and go-to-market alongside their legal counsel; does not market or sell token offerings
 - Stages: pre-seed to Series A, and token projects from private round to launch
+- Views are her own and do not represent THE PLAN
 
 ## Contact
 
