@@ -66,7 +66,9 @@
   header { position: fixed; inset: 0 0 auto; z-index: 50; padding: 1.4rem 0; transition: background .4s var(--ease), padding .4s var(--ease), box-shadow .4s var(--ease); }
   header.scrolled { background: rgba(246,241,231,.94); backdrop-filter: blur(10px); padding: .85rem 0; box-shadow: 0 1px 0 var(--line); }
   .nav { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
-  .brand { font-size: .95rem; font-weight: 500; letter-spacing: .38em; text-transform: uppercase; color: var(--black); white-space: nowrap; }
+  .brand { display: inline-flex; align-items: center; gap: 12px; font-size: .95rem; font-weight: 500; letter-spacing: .38em; text-transform: uppercase; color: var(--black); white-space: nowrap; }
+  .brand img { height: 32px; width: auto; flex: none; }
+  .foot .brand img { display: none; }
   .nav-links { display: flex; align-items: center; gap: 2.2rem; list-style: none; }
   .nav-links a { font-size: .7rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; position: relative; }
   .nav-links a:not(.btn)::after { content: ""; position: absolute; left: 0; bottom: -6px; width: 0; height: 1px; background: var(--champagne); transition: width .4s var(--ease); }
@@ -121,7 +123,8 @@
 
   /* Problem */
   .problem { background: var(--black); color: var(--cream); }
-  .problem .grid { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+  .problem .grid > :last-child { order: -1; }
+  .problem .grid { display: grid; grid-template-columns: 6fr 5fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
   .problem h2 { color: var(--cream); font-size: clamp(2rem, 4.2vw, 3.3rem); margin-top: 1rem; }
   .problem h2 em { color: var(--champagne); }
   .problem .eyebrow { color: var(--champagne); }
@@ -260,6 +263,7 @@
   /* Responsive */
   @media (max-width: 960px) {
     .problem .grid, .proof-grid, .about-grid { grid-template-columns: 1fr; }
+    .problem .grid > :last-child { order: 0; }
     .steps { grid-template-columns: 1fr 1fr; }
     .step:nth-child(3) { padding-left: 0; border-left: 0; }
     .step { padding-bottom: 2rem; }
@@ -296,7 +300,7 @@
 
 <header id="top">
   <div class="wrap nav">
-    <a href="#top" class="brand" aria-label="Alice Shikova, home">Alice Shikova</a>
+    <a href="#top" class="brand" aria-label="Alice Shikova, home"><img src="img/logo-mark-ink.png" alt="" width="45" height="32" />Alice Shikova</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
     <ul class="nav-links" id="menu">
       <li><a href="#services">Services</a></li>
