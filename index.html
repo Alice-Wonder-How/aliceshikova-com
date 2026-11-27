@@ -143,6 +143,21 @@
   .venn .ct { font: 600 15px var(--font); letter-spacing: .34em; fill: var(--black); text-anchor: middle; }
   .venn .cs { font: 400 11.5px var(--font); letter-spacing: .04em; fill: var(--champagne-deep); text-anchor: middle; }
 
+  .aud-head { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(2rem, 5vw, 5rem); align-items: end; padding-bottom: clamp(2.5rem, 5vw, 3.5rem); border-bottom: 1px solid var(--line-dark); }
+  .aud-head .close { margin: 0; }
+  .aud-cols { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .aud-col { padding: clamp(2rem, 4vw, 2.8rem) clamp(1.2rem, 2.5vw, 2.2rem) 0; border-left: 1px solid var(--line-dark); }
+  .aud-col:first-child { padding-left: 0; border-left: 0; }
+  .aud-col:last-child { padding-right: 0; }
+  .aud-col .mini { display: block; width: 64px; height: 64px; margin-bottom: 1.4rem; overflow: visible; }
+  .mini circle { fill: none; stroke-width: 1.2; }
+  .mini .off { stroke: rgba(246,241,231,.28); }
+  .mini .on { stroke: var(--champagne); fill: rgba(191,160,106,.16); }
+  .aud-col .idx { font-size: .68rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--champagne); }
+  .aud-col h3 { color: var(--cream); font-size: 1.9rem; font-weight: 300; margin: .8rem 0 1rem; }
+  .aud-col .q { font-size: 1.15rem; font-style: italic; font-weight: 300; color: var(--cream); line-height: 1.5; min-height: 3.4em; }
+  .aud-col .do { margin-top: 1.4rem; padding-top: 1.4rem; border-top: 1px solid var(--line-dark); font-size: .95rem; color: rgba(246,241,231,.68); }
+  .problem .aud-note { margin-top: clamp(2.5rem, 5vw, 3.5rem); color: rgba(246,241,231,.6); font-size: .95rem; }
   /* Three audiences */
   .aud { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
   .aud article { padding: 2.6rem 2.2rem 2.8rem 0; border-right: 1px solid var(--line); }
@@ -263,7 +278,7 @@
   /* Responsive */
   @media (max-width: 960px) {
     .problem .grid, .proof-grid, .about-grid { grid-template-columns: 1fr; }
-    .problem .grid > :last-child { order: 0; }
+    .aud-head { grid-template-columns: 1fr; align-items: start; }
     .steps { grid-template-columns: 1fr 1fr; }
     .step:nth-child(3) { padding-left: 0; border-left: 0; }
     .step { padding-bottom: 2rem; }
@@ -274,7 +289,9 @@
     .nav-links a { font-size: .9rem; }
     body.menu-open .nav-links { opacity: 1; pointer-events: auto; }
     .menu-btn { position: relative; z-index: 60; }
-    .aud, .plans, .q-grid { grid-template-columns: 1fr; }
+    .aud, .plans, .aud-cols, .q-grid { grid-template-columns: 1fr; }
+    .aud-col, .aud-col:first-child { padding: 2rem 0; border-left: 0; border-bottom: 1px solid var(--line-dark); }
+    .aud-col .q { min-height: 0; }
     .aud article, .aud article + article, .plan, .plan + .plan { padding: 2rem 0; border-left: 0; border-right: 0; border-bottom: 1px solid var(--line); }
     .summits { grid-template-columns: 1fr; }
     .talks { grid-template-columns: 1fr 1fr; }
@@ -356,62 +373,37 @@
     </div>
   </div>
 
-  <!-- Problem -->
-  <section class="problem">
-    <div class="wrap grid">
-      <div class="reveal">
-        <span class="eyebrow">The common denominator</span>
-        <h2>Every company has to win <em>3 audiences.</em></h2>
-        <p class="lead">Capital, market and network each ask a different question about the same business.</p>
-        <ul class="questions">
-          <li><b>Customers</b><span>Why should I use this product?</span></li>
-          <li><b>Investors</b><span>Why should I invest in this company?</span></li>
-          <li><b>Partners</b><span>Why should I join this ecosystem?</span></li>
-        </ul>
-        <p class="close">Most founders answer them one at a time, with 3 different stories. I answer all 3 with <em>one</em>, so your traction, your partnerships and your raise reinforce each other.</p>
-      </div>
-      <div class="reveal">
-        <svg class="venn" viewBox="30 5 540 520" role="img" aria-labelledby="venn-title">
-          <title id="venn-title">Capital (investor conviction), Market (customer adoption) and Network (strategic partners) overlap, with Shikova strategic growth at the centre.</title>
-          <circle cx="300" cy="175" r="160" />
-          <circle cx="205" cy="355" r="160" />
-          <circle cx="395" cy="355" r="160" />
-          <text class="t" x="300" y="105">CAPITAL</text>
-          <text class="s" x="300" y="133">Investor conviction</text>
-          <text class="t" x="160" y="410">MARKET</text>
-          <text class="s" x="160" y="438">Customer adoption</text>
-          <text class="t" x="440" y="410">NETWORK</text>
-          <text class="s" x="440" y="438">Strategic partners</text>
-          <rect class="core" x="218" y="262" width="164" height="64" />
-          <text class="ct" x="302" y="291">SHIKOVA</text>
-          <text class="cs" x="300" y="311">Strategic growth</text>
-        </svg>
-      </div>
-    </div>
-  </section>
-
-  <!-- Services -->
-  <section id="services">
+  <!-- Audiences -->
+  <section class="problem" id="services">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">What I do</span>
-        <h2>One story, <em>every circle.</em></h2>
+      <div class="aud-head">
+        <div class="reveal">
+          <span class="eyebrow">The common denominator</span>
+          <h2>Every company has to win <em>3 audiences.</em></h2>
+        </div>
+        <p class="close reveal">Most founders answer them one at a time, with 3 different stories. I answer all 3 with <em>one</em>, so your traction, your partnerships and your raise reinforce each other.</p>
       </div>
-      <div class="aud">
-        <article class="reveal">
+      <div class="aud-cols">
+        <article class="aud-col reveal">
+          <svg class="mini" viewBox="0 0 64 64" aria-hidden="true"><circle class="off" cx="32.0" cy="24.5" r="13"/><circle class="on" cx="24.6" cy="37.2" r="13"/><circle class="off" cx="39.4" cy="37.2" r="13"/></svg>
           <span class="idx">01 · Market</span>
           <h3>Customers</h3>
-          <p>Positioning, ICP, category language, messaging, launch plans, conversion paths and the go-to-market that turns a pitch into traction.</p>
+          <p class="q">Why should I use this product?</p>
+          <p class="do">Positioning, ICP, category language, messaging, launch plans and the go-to-market that turns a pitch into traction.</p>
         </article>
-        <article class="reveal">
+        <article class="aud-col reveal">
+          <svg class="mini" viewBox="0 0 64 64" aria-hidden="true"><circle class="off" cx="32.0" cy="24.5" r="13"/><circle class="off" cx="24.6" cy="37.2" r="13"/><circle class="on" cx="39.4" cy="37.2" r="13"/></svg>
           <span class="idx">02 · Network</span>
           <h3>Partners</h3>
-          <p>Exchanges, ecosystems, KOLs and co-marketing. The relationships that make your launch bigger than your budget.</p>
+          <p class="q">Why should I join this ecosystem?</p>
+          <p class="do">Exchanges, ecosystems, KOLs and co-marketing. The relationships that make your launch bigger than your budget.</p>
         </article>
-        <article class="reveal">
+        <article class="aud-col reveal">
+          <svg class="mini" viewBox="0 0 64 64" aria-hidden="true"><circle class="on" cx="32.0" cy="24.5" r="13"/><circle class="off" cx="24.6" cy="37.2" r="13"/><circle class="off" cx="39.4" cy="37.2" r="13"/></svg>
           <span class="idx">03 · Capital</span>
           <h3>Investors</h3>
-          <p>Investor narrative, pitch deck and data-room story, investor FAQ, and the updates that keep backers close. When there's a genuine fit, a warm introduction to someone in my network.</p>
+          <p class="q">Why should I invest in this company?</p>
+          <p class="do">Investor narrative, pitch deck and data-room story, investor FAQ, and the updates that keep backers close. When there's a genuine fit, a warm introduction to someone in my network.</p>
         </article>
       </div>
       <p class="aud-note reveal">I run it with lean, AI-powered marketing systems, so a small team ships like a big one.</p>
