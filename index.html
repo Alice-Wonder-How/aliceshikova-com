@@ -77,8 +77,8 @@
   .menu-btn { display: none; background: none; border: 0; font: 600 .7rem var(--font); letter-spacing: .2em; text-transform: uppercase; color: var(--black); cursor: pointer; }
 
   /* Hero */
-  .hero { min-height: 100vh; display: flex; align-items: center; padding: 9rem 0 5rem; }
-  .hero h1 { font-size: clamp(2.6rem, 6.2vw, 5.6rem); max-width: 14ch; margin-top: 1.6rem; text-wrap: balance; }
+  .hero { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; padding: clamp(5.5rem, 12vh, 7.5rem) 0 clamp(1.5rem, 5vh, 3.5rem); }
+  .hero h1 { font-size: clamp(2.3rem, min(6.2vw, 8.6vh), 5.6rem); max-width: 14ch; margin-top: clamp(.8rem, 2vh, 1.4rem); text-wrap: balance; }
   .hero h1 em { white-space: nowrap; }
   .hero-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(1rem, 4vw, 4rem); align-items: center; }
   .hero-art { width: 100%; max-width: 600px; justify-self: end; margin-right: calc(-1 * clamp(0rem, 2vw, 2rem)); }
@@ -109,7 +109,11 @@
     .hero-art .halo { opacity: 0 !important; }
   }
   @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } .hero-art { display: none; } }
-  .hero .sub { font-size: clamp(1.05rem, 1.8vw, 1.25rem); color: var(--ink-soft); max-width: 54ch; margin-top: 2rem; font-weight: 400; }
+  .hero .sub { font-size: clamp(1rem, min(1.8vw, 2.4vh), 1.2rem); color: var(--ink-soft); max-width: 54ch; margin-top: clamp(1rem, 2.6vh, 1.8rem); font-weight: 400; }
+  .hero .cta-row { margin-top: clamp(1.4rem, 3.4vh, 2.4rem); }
+  .hero .creds { margin-top: clamp(1.4rem, 3.4vh, 2.4rem); padding-top: clamp(1rem, 2.4vh, 1.6rem); }
+  .hero-art { max-height: 72vh; }
+  .hero-art svg { max-height: 72vh; }
   .creds { display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; margin-top: 2.2rem; padding-top: 1.6rem; border-top: 1px solid var(--line); max-width: 760px; }
   .creds span { font-size: .72rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); }
   .creds span::before { content: ""; display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--champagne); margin-right: .7rem; vertical-align: middle; }
@@ -333,6 +337,8 @@
     .roles li span { text-align: left; }
     .foot { grid-template-columns: 1fr; }
     .btn { width: 100%; justify-content: center; }
+    .hero .cta-row { flex-wrap: nowrap; gap: .6rem; }
+    .hero .cta-row .btn { width: auto; flex: 1; padding: 1.1em .8em; letter-spacing: .14em; }
     .nav-links .btn { width: auto; }
   }
 </style>
@@ -361,15 +367,15 @@
       <span class="eyebrow reveal">Go-to-market advisor for Web3 and AI founders</span>
       <h1 class="reveal">Launch, grow and raise on <em>one story.</em></h1>
       <p class="sub reveal">I help founders shape the positioning, narrative and go-to-market that win customers, partners and investors. Strategy from an operator who has worked with all 3.</p>
+      <div class="cta-row reveal">
+        <a class="btn" href="https://calendly.com/alenashikova/30min" target="_blank" rel="noopener">Book a call <span aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="#services">See how I work</a>
+      </div>
       <div class="creds reveal">
         <span>CMO, THE PLAN</span>
         <span>Ex-CMO, Folks Finance</span>
         <span>Ex-Head of Marketing, Arrays.org &amp; SPACE ID</span>
         <span>Certified Product Leader, Product School</span>
-      </div>
-      <div class="cta-row reveal">
-        <a class="btn" href="https://calendly.com/alenashikova/30min" target="_blank" rel="noopener">Book a call <span aria-hidden="true">→</span></a>
-        <a class="btn btn--ghost" href="#services">See how I work</a>
       </div>
       </div>
       <div class="hero-art" aria-hidden="true">
