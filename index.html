@@ -76,7 +76,36 @@
 
   /* Hero */
   .hero { min-height: 100vh; display: flex; align-items: center; padding: 9rem 0 5rem; }
-  .hero h1 { font-size: clamp(2.6rem, 7.4vw, 6rem); max-width: 14ch; margin-top: 1.6rem; }
+  .hero h1 { font-size: clamp(2.6rem, 6.2vw, 5.6rem); max-width: 14ch; margin-top: 1.6rem; text-wrap: balance; }
+  .hero h1 em { white-space: nowrap; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(1rem, 4vw, 4rem); align-items: center; }
+  .hero-art { width: 100%; max-width: 460px; justify-self: end; }
+  .hero-art svg { width: 100%; height: auto; display: block; overflow: visible; }
+  .hero-art .ring { fill: none; stroke: var(--champagne); stroke-width: 1.1; stroke-dasharray: 600; stroke-dashoffset: 600; animation: ring-draw 2.2s var(--ease) forwards; }
+  .hero-art .r2 { animation-delay: .25s; } .hero-art .r3 { animation-delay: .5s; }
+  .hero-art .orbit { fill: none; stroke: var(--champagne); stroke-width: .6; stroke-dasharray: 2 7; opacity: 0; animation: fade-in 1.6s 1.4s var(--ease) forwards; }
+  .hero-art .spin { transform-origin: 200px 200px; animation: spin 90s linear infinite; }
+  .hero-art .b1 { animation: breathe-1 7s 2.4s ease-in-out infinite alternate; }
+  .hero-art .b2 { animation: breathe-2 7s 2.4s ease-in-out infinite alternate; }
+  .hero-art .b3 { animation: breathe-3 7s 2.4s ease-in-out infinite alternate; }
+  .hero-art .core { fill: var(--champagne-deep); transform-origin: 200px 205px; opacity: 0; animation: fade-in 1s 1.6s forwards, pulse 3.6s 2.6s ease-in-out infinite; }
+  .hero-art .halo { fill: none; stroke: var(--champagne); stroke-width: .8; transform-origin: 200px 205px; opacity: 0; animation: halo 3.6s 2.6s ease-out infinite; }
+  .hero-art .sat { transform-origin: 200px 205px; animation: spin 26s linear infinite reverse; }
+  .hero-art .sat circle { fill: var(--champagne); opacity: 0; animation: fade-in 1s 2s forwards; }
+  .hero-art text { font: 600 9px var(--font); letter-spacing: .32em; fill: var(--ink-soft); text-anchor: middle; opacity: 0; animation: fade-in 1.2s 2.2s forwards; }
+  @keyframes ring-draw { to { stroke-dashoffset: 0; } }
+  @keyframes fade-in { to { opacity: 1; } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes breathe-1 { to { transform: translate(0, -7px); } }
+  @keyframes breathe-2 { to { transform: translate(-6px, 4px); } }
+  @keyframes breathe-3 { to { transform: translate(6px, 4px); } }
+  @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.35); } }
+  @keyframes halo { 0% { transform: scale(.4); opacity: .9; } 100% { transform: scale(4.5); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-art *, .hero-art .ring { animation: none !important; stroke-dashoffset: 0; opacity: 1 !important; }
+    .hero-art .halo { opacity: 0 !important; }
+  }
+  @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } .hero-art { display: none; } }
   .hero .sub { font-size: clamp(1.05rem, 1.8vw, 1.25rem); color: var(--ink-soft); max-width: 54ch; margin-top: 2rem; font-weight: 400; }
   .creds { display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; margin-top: 2.2rem; padding-top: 1.6rem; border-top: 1px solid var(--line); max-width: 760px; }
   .creds span { font-size: .72rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); }
@@ -282,7 +311,8 @@
 <main>
   <!-- Hero -->
   <section class="hero">
-    <div class="wrap">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
       <span class="eyebrow reveal">Go-to-market advisor for Web3 and AI founders</span>
       <h1 class="reveal">Launch, grow and raise on <em>one story.</em></h1>
       <p class="sub reveal">I help founders shape the positioning, narrative and go-to-market that win customers, partners and investors. Strategy from an operator who has worked with all 3.</p>
@@ -295,6 +325,19 @@
       <div class="cta-row reveal">
         <a class="btn" href="https://calendly.com/alenashikova/30min" target="_blank" rel="noopener">Book a call <span aria-hidden="true">→</span></a>
         <a class="btn btn--ghost" href="#services">See how I work</a>
+      </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 400 410">
+          <circle class="orbit" cx="200" cy="205" r="178" />
+          <g><g class="b1"><circle class="ring r1" cx="200.0" cy="147.0" r="92" pathLength="600"/></g><g class="b2"><circle class="ring r2" cx="149.8" cy="234.0" r="92" pathLength="600"/></g><g class="b3"><circle class="ring r3" cx="250.2" cy="234.0" r="92" pathLength="600"/></g></g>
+          <circle class="halo" cx="200" cy="205" r="6" />
+          <circle class="core" cx="200" cy="205" r="4" />
+          <g class="sat"><circle cx="200" cy="27" r="5" /></g>
+          <text x="200" y="41">CAPITAL</text>
+          <text x="110" y="348">MARKET</text>
+          <text x="290" y="348">NETWORK</text>
+        </svg>
       </div>
     </div>
   </section>
