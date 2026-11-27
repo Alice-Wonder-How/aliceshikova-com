@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://aliceshikova.com/" />
 <meta property="og:title" content="Alice Shikova | Go-to-Market Advisor" />
 <meta property="og:description" content="One story for customers, partners and investors." />
-<meta property="og:image" content="https://aliceshikova.com/img/stage-agentic-finance.jpg" />
+<meta property="og:image" content="https://aliceshikova.com/img/speaking/nyc-agentic-finance.jpg" />
 <link rel="icon" type="image/png" href="img/favicon.png" />
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,14 +18,7 @@
 {"@context":"https://schema.org","@graph":[
  {"@type":"Person","name":"Alice Shikova","jobTitle":"CMO, THE PLAN · Founder, Shikova GTM Advisory","url":"https://aliceshikova.com/",
   "sameAs":["https://x.com/AliceSh15","https://www.linkedin.com/in/alice-shikova-36a708194/"],
-  "hasCredential":{"@type":"EducationalOccupationalCredential","name":"Certified Product Leader","recognizedBy":{"@type":"Organization","name":"Product School"}}},
- {"@type":"FAQPage","mainEntity":[
-  {"@type":"Question","name":"Can you introduce us to investors?","acceptedAnswer":{"@type":"Answer","text":"Sometimes. When there is a genuine fit, I may make a warm introduction to someone I already know. I do not solicit investors on your behalf, take part in negotiations or take any fee tied to the money you raise."}},
-  {"@type":"Question","name":"Do you take a percentage of the money raised?","acceptedAnswer":{"@type":"Answer","text":"No. I work on fixed fees and retainers, so my advice stays independent of the size of your cheque."}},
-  {"@type":"Question","name":"Do you work on token raises?","acceptedAnswer":{"@type":"Answer","text":"Yes, on positioning, materials and go-to-market, always alongside your legal counsel. I do not market or sell the token offering itself."}},
-  {"@type":"Question","name":"What stage do you work with?","acceptedAnswer":{"@type":"Answer","text":"Pre-seed to Series A, and token projects from private round to launch."}}
- ]}
-]}
+  "hasCredential":{"@type":"EducationalOccupationalCredential","name":"Certified Product Leader","recognizedBy":{"@type":"Organization","name":"Product School"}}}]}
 </script>
 <style>
   :root {
@@ -161,16 +154,35 @@
   .step p { color: rgba(246,241,231,.72); font-size: .95rem; }
 
   /* Speaking */
-  .stage { display: grid; grid-template-columns: 5fr 7fr; gap: 1.5rem; align-items: end; }
-  .stage figure { margin: 0; }
-  .stage img { width: 100%; height: 100%; object-fit: cover; }
-  .stage .tall img { aspect-ratio: 4/5; }
-  .stage .wide img { aspect-ratio: 4/3; }
-  .stage figcaption { margin-top: .9rem; font-size: .72rem; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); }
-  .venues { list-style: none; display: flex; flex-wrap: wrap; gap: .8rem 2.4rem; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
-  .venues li { font-size: 1rem; font-weight: 400; color: var(--black); }
+  .sub-eyebrow { display: block; margin: 0 0 1.4rem; font-size: .7rem; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-soft); }
+  .summits { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 3vw, 2.5rem); margin-bottom: clamp(3rem, 6vw, 4.5rem); }
+  .summit img { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
+  .summit .meta, .talk .meta { display: block; margin-top: 1.1rem; font-size: .66rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--champagne-deep); }
+  .summit h3 { font-size: 1.35rem; font-weight: 400; margin-top: .5rem; }
+  .summit .links { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: .9rem; }
+  .summit .links a, .also a { font-size: .7rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; border-bottom: 1px solid var(--champagne); padding-bottom: 2px; transition: border-color .3s var(--ease); }
+  .summit .links a:hover, .also a:hover { border-color: var(--black); }
+  .talks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
+  .talk .thumb { position: relative; display: block; overflow: hidden; background: var(--black); }
+  .talk img { width: 100%; aspect-ratio: 16/9; object-fit: cover; transition: transform .8s var(--ease), opacity .4s var(--ease); }
+  .talk:hover img { transform: scale(1.04); opacity: .85; }
+  .talk .play { position: absolute; left: 12px; bottom: 12px; width: 38px; height: 38px; border-radius: 50%; background: rgba(246,241,231,.92); display: grid; place-items: center; }
+  .talk .play::after { content: ""; border-left: 10px solid var(--black); border-top: 6px solid transparent; border-bottom: 6px solid transparent; margin-left: 3px; }
+  .talk h3 { font-size: .98rem; font-weight: 400; line-height: 1.45; margin-top: .45rem; }
+  .also { list-style: none; margin-top: clamp(2.5rem, 5vw, 3.5rem); padding-top: 1.6rem; border-top: 1px solid var(--line); display: grid; gap: .9rem; }
+  .also li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1.5rem; font-size: .98rem; }
   .speak-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem; margin-top: 2.6rem; }
-  .speak-foot p { color: var(--ink-soft); font-size: .95rem; }
+  .speak-foot p { color: var(--ink-soft); font-size: .95rem; max-width: 60ch; }
+  .roles li > details { width: 100%; border-bottom: 0; }
+  .roles details summary::after { content: none; }
+  .roles details summary span { margin-left: auto; }
+  .roles details summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 1rem; }
+  .roles details summary::-webkit-details-marker { display: none; }
+  .roles details summary span::after { content: " +"; color: var(--champagne-deep); }
+  .roles details[open] summary span::after { content: " −"; }
+  .roles details ul { list-style: none; margin-top: .8rem; display: grid; gap: .6rem; }
+  .roles details ul a { font-size: .92rem; color: var(--ink); border-bottom: 1px solid var(--champagne); }
+  .roles details ul a:hover { border-color: var(--black); }
 
   /* Testimonials */
   .quotes { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -231,13 +243,15 @@
     .menu-btn { position: relative; z-index: 60; }
     .aud, .plans, .q-grid { grid-template-columns: 1fr; }
     .aud article, .aud article + article, .plan, .plan + .plan { padding: 2rem 0; border-left: 0; border-right: 0; border-bottom: 1px solid var(--line); }
-    .stage { grid-template-columns: 1fr; }
+    .summits { grid-template-columns: 1fr; }
+    .talks { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 560px) {
     body { font-size: 16px; }
     .steps { grid-template-columns: 1fr; }
     .step + .step { padding-left: 0; border-left: 0; border-top: 1px solid var(--line-dark); }
     .questions li { grid-template-columns: 1fr; gap: .2rem; }
+    .talks { grid-template-columns: 1fr; }
     .stats { gap: 1rem; }
     .stat strong { font-size: 2.2rem; }
     .stat span { font-size: .6rem; letter-spacing: .12em; }
@@ -362,21 +376,20 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="eyebrow">Engagements</span>
-        <h2>Ways to work together.</h2>
       </div>
       <div class="plans">
         <article class="plan reveal">
-          <span class="meta">6–8 weeks · fixed fee</span>
+          <span class="meta">6–8 weeks</span>
           <h3>Go-to-Market Sprint</h3>
           <p>Positioning, ICP, messaging, launch plan and your first campaigns. You leave with one story your whole team can sell.</p>
         </article>
         <article class="plan reveal">
-          <span class="meta">4–6 weeks · fixed fee</span>
+          <span class="meta">4–6 weeks</span>
           <h3>Investor Readiness Sprint</h3>
           <p>Before you speak to investors. Narrative, deck, data-room story, investor FAQ and objection map, built on the same story as your go-to-market.</p>
         </article>
         <article class="plan reveal">
-          <span class="meta">Monthly retainer</span>
+          <span class="meta">Ongoing</span>
           <h3>Marketing Advisory</h3>
           <p>A senior marketing consultant alongside your team. Strategy, messaging reviews, campaign direction and a monthly working session.</p>
         </article>
@@ -407,7 +420,11 @@
           <li><b>Ex-Head of Marketing</b><span>Arrays.org &amp; SPACE ID</span></li>
           <li><b>Ex-CMO</b><span>Folks Finance</span></li>
           <li><b>Certified Product Leader</b><span>Product School, San Francisco</span></li>
-          <li><b>Writer</b><span>CoinMarketCap</span></li>
+          <li><details><summary><b>Writer</b><span>CoinMarketCap</span></summary>
+            <ul>
+              <li><a href="https://coinmarketcap.com/academy/article/web3-infrastructure-isnt-ready-for-ai-agents-heres-what-needs-to-change" target="_blank" rel="noopener">Web3 infrastructure isn't ready for AI agents. Here's what needs to change</a></li>
+              <li><a href="https://coinmarketcap.com/academy/article/why-ai-agents-need-web3-names-to-reach-their-full-potential" target="_blank" rel="noopener">Why AI agents need Web3 names to reach their full potential</a></li>
+            </ul></details></li>
           <li><b>Speaker</b><span>United Nations Blockchain Academy</span></li>
           <li><b>Member</b><span>Safary &amp; Myosin marketing networks</span></li>
         </ul>
@@ -415,21 +432,6 @@
     </div>
   </section>
 
-  <!-- How -->
-  <section class="how">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">How I work</span>
-        <h2>4 moves from brief to traction.</h2>
-      </div>
-      <div class="steps">
-        <div class="step reveal"><span class="num">01</span><h3>Discover</h3><p>Your product, market, partners and investors, and the gaps in trust between them.</p></div>
-        <div class="step reveal"><span class="num">02</span><h3>Shape</h3><p>One narrative, the proof points behind it, and the materials for each audience.</p></div>
-        <div class="step reveal"><span class="num">03</span><h3>Run</h3><p>Launches, content, events and campaigns, with a weekly rhythm.</p></div>
-        <div class="step reveal"><span class="num">04</span><h3>Compound</h3><p>Track what moves customers and partners. Double down on it. Cut the rest.</p></div>
-      </div>
-    </div>
-  </section>
 
   <!-- Speaking -->
   <section id="speaking">
@@ -437,29 +439,65 @@
       <div class="sec-head reveal">
         <span class="eyebrow">Speaking</span>
         <h2>On <em>stage.</em></h2>
-        <p>Keynotes, panels, moderation and judging on Web3 infrastructure, DeFi, AI agents and fintech growth. 20+ global stages in the last year.</p>
+        <p>Keynotes, panels and moderation on AI agents, Web3 infrastructure, DeFi and fintech growth. 20+ global stages in the last year.</p>
       </div>
-      <div class="stage">
-        <figure class="tall reveal">
-          <img src="img/stage-agentic-finance.jpg" alt="Alice Shikova on a panel at the Agentic Finance Summit" loading="lazy" />
-          <figcaption>Agentic Finance Summit · Payment rails for agent commerce</figcaption>
-        </figure>
-        <figure class="wide reveal">
-          <img src="img/stage-panel.jpg" alt="Alice Shikova speaking on stage during a panel" loading="lazy" />
-          <figcaption>On stage · Panel discussion</figcaption>
-        </figure>
+
+      <span class="sub-eyebrow reveal">Agentic Summits</span>
+      <div class="summits">
+        <article class="summit reveal">
+          <a href="https://x.com/AliceSh15/status/2106586619927244831" target="_blank" rel="noopener"><img src="img/speaking/tokyo-1.jpg" alt="Alice Shikova moderating the Who Controls the Agent? panel at Agentic Summit Tokyo" loading="lazy" /></a>
+          <span class="meta">Agentic Summit · Tokyo · 2026</span>
+          <h3>Moderator: Who controls the agent?</h3>
+          <div class="links">
+            <a href="https://www.youtube.com/watch?v=F6uFLPbg25g" target="_blank" rel="noopener">Watch the panel</a>
+            <a href="https://x.com/AliceSh15/status/2106586619927244831" target="_blank" rel="noopener">X post</a>
+            <a href="https://www.linkedin.com/feed/update/urn:li:activity:7512349446655963136/" target="_blank" rel="noopener">LinkedIn post</a>
+          </div>
+        </article>
+        <article class="summit reveal">
+          <a href="https://x.com/AliceSh15/status/2061432721172242776" target="_blank" rel="noopener"><img src="img/speaking/nyc-agentic-finance.jpg" alt="Alice Shikova on the Payment Rail Selection for Agent Commerce panel at Agentic Finance Summit New York" loading="lazy" style="object-position:50% 70%" /></a>
+          <span class="meta">Agentic Finance Summit · New York · 2026</span>
+          <h3>Payment rail selection for agent commerce</h3>
+          <div class="links">
+            <a href="https://www.youtube.com/watch?v=lRHrsBERcxM" target="_blank" rel="noopener">Watch the panel</a>
+            <a href="https://x.com/AliceSh15/status/2061432721172242776" target="_blank" rel="noopener">X post</a>
+            <a href="https://www.linkedin.com/feed/update/urn:li:activity:7477115417589747713/" target="_blank" rel="noopener">LinkedIn post</a>
+          </div>
+        </article>
       </div>
-      <ul class="venues reveal">
-        <li>United Nations Blockchain Academy</li>
-        <li>a16z Tech Week, SF &amp; NYC</li>
-        <li>Web Summit Lisbon</li>
-        <li>Devconnect Buenos Aires</li>
-        <li>ETH Milan</li>
-        <li>ETH Warsaw</li>
-        <li>Futurist Miami</li>
+
+      <span class="sub-eyebrow reveal">Keynotes</span>
+      <div class="talks">
+        <a class="talk reveal" href="https://www.youtube.com/watch?v=b_b13BkTgN8" target="_blank" rel="noopener">
+          <span class="thumb"><img src="img/speaking/yt-milan.jpg" alt="" loading="lazy" /><span class="play" aria-hidden="true"></span></span>
+          <span class="meta">ETHMilan · 2025</span>
+          <h3>The rise of AI agents and why Web3 infrastructure is nowhere near ready</h3>
+        </a>
+        <a class="talk reveal" href="https://www.youtube.com/watch?v=Z-gEjsKDwF8" target="_blank" rel="noopener">
+          <span class="thumb"><img src="img/speaking/yt-warsaw.jpg" alt="" loading="lazy" /><span class="play" aria-hidden="true"></span></span>
+          <span class="meta">ETHWarsaw · 2025</span>
+          <h3>The rise of AI agents and why Web3 infrastructure is nowhere near ready</h3>
+        </a>
+        <a class="talk reveal" href="https://www.youtube.com/watch?v=EhBNV-6ilAc" target="_blank" rel="noopener">
+          <span class="thumb"><img src="img/speaking/yt-ethcc.jpg" alt="" loading="lazy" /><span class="play" aria-hidden="true"></span></span>
+          <span class="meta">EthCC · Cannes</span>
+          <h3>From experiments to adoption: why AI companies struggle with monetization and GTM</h3>
+        </a>
+        <a class="talk reveal" href="https://www.youtube.com/watch?v=oXox0gdg99w" target="_blank" rel="noopener">
+          <span class="thumb"><img src="img/speaking/yt-buildeth.jpg" alt="" loading="lazy" /><span class="play" aria-hidden="true"></span></span>
+          <span class="meta">BuildETH · a16z Tech Week SF · 2025</span>
+          <h3>AI agents and the protocols and primitives needed to support them</h3>
+        </a>
+      </div>
+
+      <ul class="also reveal">
+        <li><span>Host, Agents Day by Epic Web3 · EthCC Cannes · 2025</span><a href="https://x.com/epicweb3/status/1939005449438920764" target="_blank" rel="noopener">X post</a></li>
+        <li><span>Moderator, Agents Among Us by 0G · Buenos Aires · 2025</span><a href="https://x.com/spaceidprotocol/status/1990706311496151416" target="_blank" rel="noopener">X post</a></li>
+        <li><span>Speaker, United Nations Blockchain Academy</span></li>
       </ul>
+
       <div class="speak-foot reveal">
-        <p>Also writing for CoinMarketCap, mentoring and judging.</p>
+        <p>Also a16z Tech Week NYC, Web Summit Lisbon, Devconnect Buenos Aires and Futurist Miami.</p>
         <a class="btn btn--ghost" href="https://calendly.com/alenashikova/30min" target="_blank" rel="noopener">Invite me to speak</a>
       </div>
     </div>
@@ -474,32 +512,15 @@
         <h2>Hi, I'm <em>Alice.</em></h2>
       </div>
       <div class="about-body reveal">
-        <p>I started in marketing and kept ending up in the room where the money is decided. Founders asked me to sharpen their deck. Then to host the investor dinner. Then to plan the launch that came after it.</p>
-        <p>To be clear about where I stand: I'm CMO at THE PLAN, where I participate in our fundraising. That's my day job, and it keeps me in front of investors every week.</p>
-        <p>I founded Shikova GTM Advisory because I'm well connected across founders, funds, exchanges and ecosystems, and I meet too many good teams with a great product and an unclear story. The advisory lets me help a small number of them, with the same marketing playbook I use every day.</p>
-        <p>Before THE PLAN, I was CMO at Folks Finance and Head of Marketing at Arrays.org and SPACE ID. I'm a certified product leader through Product School in San Francisco, so I read a product the way an investor does, before I read the marketing. I write for CoinMarketCap and have spoken at the United Nations Blockchain Academy, a16z Tech Week and Web Summit.</p>
+        <p>I started in marketing and kept ending up in the room where the money is decided. Founders asked me to sharpen their deck. Then to host the investor dinner. Then to plan the launch that came after.</p>
+        <p>To be clear about where I stand: I'm the CMO of THE PLAN, where I participate in our fundraising. That's my day job, and it keeps me in front of investors every week.</p>
+        <p>I founded Shikova GTM Advisory because I'm well connected across founders, funds, exchanges and ecosystems, and I meet too many good teams with a great product and an unclear story.</p>
+        <p>Before THE PLAN, I was CMO at Folks Finance. I'm a certified product leader, so I read the product the way an investor does, before I read the marketing. I write for CoinMarketCap and have spoken at the United Nations Blockchain Academy.</p>
         <p>Today I sit across all 3 sides: what customers buy, what investors back and what partners join. I like the people side most. The conversations with founders, funds and the investors behind them are where a story gets tested.</p>
       </div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section class="faq">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2>Good questions.</h2>
-      </div>
-      <div class="faq-list reveal">
-        <details><summary>You're CMO at THE PLAN. How does the advisory fit?</summary><p>THE PLAN is my full-time role and I participate in its fundraising. I take on a small number of advisory clients alongside it, and I'll tell you up front about any overlap between your round and THE PLAN's.</p></details>
-        <details><summary>Can you introduce us to investors?</summary><p>Sometimes. When there is a genuine fit, I may make a warm introduction to someone I already know. I don't solicit investors on your behalf, take part in negotiations or take any fee tied to the money you raise.</p></details>
-        <details><summary>Do you take a percentage of the money raised?</summary><p>No. I work on fixed fees and retainers, so my advice stays independent of the size of your cheque.</p></details>
-        <details><summary>Do you work with token projects?</summary><p>Yes, on positioning, materials and go-to-market, always alongside your legal counsel. I don't market or sell the token offering itself.</p></details>
-        <details><summary>What stage do you work with?</summary><p>Pre-seed to Series A, and token projects from private round to launch.</p></details>
-        <details><summary>Can you stay on after a sprint?</summary><p>Yes, through the monthly Marketing Advisory retainer. I advise your team; I don't take on an executive role inside your company.</p></details>
-      </div>
-    </div>
-  </section>
 
   <!-- Final CTA -->
   <section class="final">
