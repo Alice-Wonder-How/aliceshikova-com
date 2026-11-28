@@ -112,7 +112,21 @@
     .hero-art *, .hero-art .ring { animation: none !important; stroke-dashoffset: 0; fill-opacity: 1; opacity: 1 !important; }
     .hero-art .halo { opacity: 0 !important; }
   }
-  @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } .hero-art { display: none; } }
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 0; }
+    .hero { padding-top: clamp(4.75rem, 11vh, 6rem); align-items: flex-start; }
+    .hero-art { order: -1; justify-self: start; width: min(60vw, 27vh, 300px); max-width: none; margin: 0 0 clamp(.4rem, 1.6vh, 1.2rem) -6px; }
+    .hero-art svg { max-height: none; }
+    .hero-art text { font-size: 19px; letter-spacing: .24em; }
+    .hero-art .ring { stroke-width: 2.4; }
+    .hero-art .orbit { stroke-width: 1.4; }
+  }
+  @media (max-width: 560px) {
+    .hero .eyebrow { font-size: .6rem; letter-spacing: .14em; white-space: nowrap; }
+    .hero h1 { font-size: clamp(2.1rem, min(10vw, 6.4vh), 2.8rem); }
+    .hero .sub { font-size: .93rem; line-height: 1.55; margin-top: .9rem; }
+    .hero .cta-row { margin-top: 1.2rem; }
+  }
   .hero .sub { font-size: clamp(1rem, min(1.8vw, 2.4vh), 1.2rem); color: var(--ink-soft); max-width: 54ch; margin-top: clamp(1rem, 2.6vh, 1.8rem); font-weight: 400; }
   .hero .cta-row { margin-top: clamp(1.4rem, 3.4vh, 2.4rem); }
   .hero .creds { margin-top: clamp(1.4rem, 3.4vh, 2.4rem); padding-top: clamp(1rem, 2.4vh, 1.6rem); }
@@ -348,6 +362,22 @@
     .hero .cta-row { flex-wrap: nowrap; gap: .6rem; }
     .hero .cta-row .btn { width: auto; flex: 1; padding: 1.1em .8em; letter-spacing: .14em; }
     .nav-links .btn { width: auto; }
+  }
+  /* phone layout: swipeable rows, compact media */
+  @media (max-width: 820px) {
+    .summits, .talks { display: flex; grid-template-columns: none; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; margin-left: calc(-1 * var(--gutter)); margin-right: calc(-1 * var(--gutter)); padding: 0 var(--gutter) .6rem; scroll-padding-left: var(--gutter); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .summits::-webkit-scrollbar, .talks::-webkit-scrollbar { display: none; }
+    .summit { flex: 0 0 86%; scroll-snap-align: start; }
+    .talk { flex: 0 0 74%; scroll-snap-align: start; }
+    .summits { margin-bottom: 2.6rem; }
+    .portrait { max-width: min(64vw, 260px); }
+    .portrait::after { inset: 10px -10px -10px 10px; }
+  }
+  @media (max-width: 560px) {
+    .logos .wrap { gap: 1rem; }
+    .logo-list { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: .7rem 1rem; width: 100%; }
+    .logo-list li { font-size: .82rem; }
+    .aud-col .mini { width: 52px; height: 52px; margin-bottom: 1rem; }
   }
 </style>
 </head>
