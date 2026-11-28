@@ -49,6 +49,10 @@
   h1, h2, h3 { font-weight: 300; color: var(--black); letter-spacing: -.02em; line-height: 1.1; }
   h1 em, h2 em { font-style: italic; color: var(--champagne-deep); font-weight: 300; }
   section { padding: clamp(4.5rem, 10vw, 8rem) 0; }
+  /* back-to-back cream sections share one gap instead of two */
+  #work { padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+  #speaking { padding-top: clamp(2.5rem, 5vw, 4rem); padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+  #about { padding-top: clamp(2.5rem, 5vw, 4rem); }
   .sec-head { max-width: 760px; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
   .sec-head h2 { font-size: clamp(2rem, 4.6vw, 3.4rem); margin-top: 1rem; }
   .sec-head p { margin-top: 1.2rem; color: var(--ink-soft); max-width: 56ch; }
