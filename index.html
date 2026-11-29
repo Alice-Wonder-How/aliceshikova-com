@@ -304,7 +304,7 @@
   .about-body p { color: var(--ink); font-weight: 400; }
   .about-body p:first-child { font-size: 1.25rem; font-weight: 300; color: var(--black); line-height: 1.55; }
 
-  .portrait { margin: clamp(1.8rem, 4vw, 2.8rem) 0 0; max-width: 420px; position: relative; isolation: isolate; }
+  .portrait { margin: clamp(1.8rem, 4vw, 2.8rem) 0 0; max-width: 300px; position: relative; isolation: isolate; }
   .portrait img { width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 30%; }
   .portrait::after { content: ""; position: absolute; inset: 14px -14px -14px 14px; border: 1px solid var(--champagne); z-index: -1; }
   /* FAQ */
@@ -339,9 +339,15 @@
   @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
 
   /* Responsive */
+  @media (max-width: 1040px) {
+    .menu-btn { display: block; position: relative; z-index: 60; }
+    .nav-links { position: fixed; inset: 0; background: var(--cream); flex-direction: column; justify-content: center; gap: 2rem; opacity: 0; pointer-events: none; transition: opacity .35s var(--ease); }
+    .nav-links a { font-size: .9rem; }
+    body.menu-open .nav-links { opacity: 1; pointer-events: auto; }
+  }
   @media (max-width: 960px) {
     .problem .grid, .proof-grid, .about-grid { grid-template-columns: 1fr; }
-    .portrait { max-width: 340px; }
+    .portrait { max-width: 260px; }
     .aud-head { grid-template-columns: 1fr; align-items: start; }
     .steps { grid-template-columns: 1fr 1fr; }
     .step:nth-child(3) { padding-left: 0; border-left: 0; }
@@ -362,6 +368,8 @@
   }
   @media (max-width: 560px) {
     body { font-size: 16px; }
+    header .brand { font-size: .78rem; letter-spacing: .3em; gap: 10px; }
+    header .brand img { height: 28px; }
     .steps { grid-template-columns: 1fr; }
     .step + .step { padding-left: 0; border-left: 0; border-top: 1px solid var(--line-dark); }
     .questions li { grid-template-columns: 1fr; gap: .2rem; }
@@ -386,7 +394,7 @@
     .summit { flex: 0 0 86%; scroll-snap-align: start; }
     .talk { flex: 0 0 74%; scroll-snap-align: start; }
     .summits { margin-bottom: 2.6rem; }
-    .portrait { max-width: min(64vw, 260px); }
+    .portrait { max-width: min(52vw, 210px); }
     .portrait::after { inset: 10px -10px -10px 10px; }
   }
   @media (max-width: 560px) {
@@ -407,6 +415,7 @@
       <li><a href="#services">Services</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#speaking">Speaking</a></li>
+      <li><a href="/blog/">Blog</a></li>
       <li><a href="#about">About</a></li>
       <li><a class="btn" href="https://calendly.com/alenashikova/30min" target="_blank" rel="noopener">Book a call</a></li>
     </ul>
@@ -490,7 +499,7 @@
           <p class="do">A credible market opportunity, defensible positioning and a clear path to value creation.</p>
         </article>
       </div>
-      <p class="aud-note reveal">I run it with lean, AI-powered marketing systems, so a small team ships like a big one.</p>
+      <p class="aud-note reveal">We run it with lean, AI-powered marketing systems, so a small team ships like a big one.</p>
     </div>
   </section>
 
@@ -616,7 +625,7 @@
 
       <div class="speak-foot reveal">
         <p>Also a16z Tech Week NYC, Web Summit Lisbon, Devconnect Buenos Aires and Futurist Miami.</p>
-        <a class="btn btn--ghost" href="https://calendly.com/alenashikova/30min" target="_blank" rel="noopener">Invite me to speak</a>
+        <a class="btn btn--ghost" href="https://calendly.com/alenashikova/30min" target="_blank" rel="noopener">Invite Alice to speak</a>
       </div>
     </div>
   </section>
@@ -626,18 +635,18 @@
   <section id="about">
     <div class="wrap about-grid">
       <div class="reveal">
-        <span class="eyebrow">About</span>
-        <h2>Hi, I'm <em>Alice.</em></h2>
+        <span class="eyebrow">Founder</span>
+        <h2>Meet <em>Alice.</em></h2>
         <figure class="portrait">
           <img src="img/alice.jpg" alt="Alice Shikova" width="1024" height="1024" loading="lazy" />
         </figure>
       </div>
       <div class="about-body reveal">
-        <p>I started in marketing and kept ending up in the room where the money is decided. Founders asked me to sharpen their deck. Then to host the investor dinner. Then to plan the launch that came after.</p>
-        <p>To be clear about where I stand: I'm the CMO of THE PLAN, where I participate in our fundraising. That's my day job, and it keeps me in front of investors every week.</p>
-        <p>I founded Shikova GTM Advisory because I'm well connected across founders, funds, exchanges and ecosystems, and I meet too many good teams with a great product and an unclear story.</p>
-        <p>Before THE PLAN, I was CMO at Folks Finance. I'm a certified product leader, so I read the product the way an investor does, before I read the marketing. I write for CoinMarketCap and have spoken at the United Nations Blockchain Academy.</p>
-        <p>Today I sit across all 3 sides: what customers buy, what investors back and what partners join. I like the people side most. The conversations with founders, funds and the investors behind them are where a story gets tested.</p>
+        <p>Alice started in marketing and kept ending up in the room where the money is decided. Founders asked her to sharpen their deck. Then to host the investor dinner. Then to plan the launch that came after.</p>
+        <p>To be clear about where she stands: Alice is the CMO of THE PLAN, where she participates in its fundraising. That's her day job, and it keeps her in front of investors every week.</p>
+        <p>She founded Shikova GTM Advisory because she's well connected across founders, funds, exchanges and ecosystems, and she kept meeting good teams with a great product and an unclear story.</p>
+        <p>Before THE PLAN, she was CMO at Folks Finance. She's a certified product leader, so she reads the product the way an investor does, before the marketing. She writes for CoinMarketCap and has spoken at the United Nations Blockchain Academy.</p>
+        <p>Today she sits across all 3 sides: what customers buy, what investors back and what partners join. The people side is her favourite. The conversations with founders, funds and the investors behind them are where a story gets tested.</p>
       </div>
     </div>
   </section>
@@ -665,7 +674,7 @@
       <a href="https://calendly.com/alenashikova/30min" target="_blank" rel="noopener">Book a call</a>
       <a href="/policy/">Privacy</a>
     </nav>
-    <p class="legal">Shikova GTM Advisory provides marketing and communications consulting. I am not a broker-dealer or investment adviser. I don't solicit investors, negotiate terms or take fees based on capital raised. Nothing on this site is an offer of securities or investment advice. Views on this site are my own and do not represent THE PLAN. © 2026 Alice Shikova.</p>
+    <p class="legal">Shikova GTM Advisory provides marketing and communications consulting. We are not a broker-dealer or investment adviser. We don't solicit investors, negotiate terms or take fees based on capital raised. Nothing on this site is an offer of securities or investment advice. Views on this site are our own and do not represent THE PLAN. © 2026 Alice Shikova.</p>
   </div>
 </footer>
 
