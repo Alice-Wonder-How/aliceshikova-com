@@ -63,6 +63,9 @@ footer{background:var(--black);color:rgba(246,241,231,.62);padding:2.6rem 0 3rem
   header .brand{font-size:.78rem;letter-spacing:.3em;gap:10px}
   header .brand img{height:28px}
   .foot{grid-template-columns:1fr}
-  .foot-links{flex-wrap:wrap;gap:1rem 1.6rem}
+  .foot-links{flex-wrap:wrap;gap:0 1.6rem}
+  .foot-links a{display:inline-block;padding:.7rem 0}
+  .article h1,.post-card h2{text-wrap:balance}
+  .prose h2{text-wrap:balance}
   .cta-box .btn{width:100%;justify-content:center}
 }

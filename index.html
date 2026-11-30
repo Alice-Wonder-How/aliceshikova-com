@@ -405,6 +405,22 @@
     .logo-list li { font-size: .82rem; }
     .aud-col .mini { width: 52px; height: 52px; margin-bottom: 1rem; }
   }
+  /* phone polish */
+  h2 { text-wrap: balance; }
+  .final h2 em { white-space: nowrap; }
+  .hero > .wrap { width: 100%; }
+  @media (max-width: 560px) {
+    .hero .eyebrow { display: block; font-size: .64rem; letter-spacing: .16em; line-height: 1.6; white-space: normal; text-wrap: balance; }
+    .stat span { font-size: .64rem; }
+    .foot-links { flex-wrap: wrap; gap: 0 1.6rem; }
+    .foot-links a { display: inline-block; padding: .7rem 0; }
+    .aud-col, .aud-col:first-child { display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: 1.1rem; align-items: start; padding: 1.7rem 0; }
+    .aud-col .mini { grid-row: 1 / span 3; width: 48px; height: 48px; margin: .2rem 0 0; }
+    .aud-col h3 { font-size: 1.6rem; margin: .35rem 0 .25rem; }
+    .aud-col .q { min-height: 0; font-size: 1.05rem; }
+    .aud-col .do { grid-column: 1 / -1; margin-top: .9rem; padding-top: 0; border-top: 0; }
+    .about-grid h2 { font-size: 1.85rem; }
+  }
 </style>
 </head>
 <body>
